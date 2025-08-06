@@ -8,7 +8,7 @@ function Header(){
   const { cartCount } = useCart();
   return (
     <header>
-      <h1>QuickMart</h1>
+      <h1>Updated QuickMart</h1>
       <nav>
         <ul>
           <Link to="/login">Login</Link>
@@ -25,5 +25,6 @@ function Header(){
 };
 
 export default Header;
+
 
 
